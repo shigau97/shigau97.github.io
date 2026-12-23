@@ -78,7 +78,7 @@ h2::before { content: ""; display: block; width: 32px; height: 2px; background: 
 .button { border: 1px solid var(--link); border-radius: 99px; padding: 3px 12px; font-weight: 600; }
 .more { margin: 14px 0 0; }
 
-footer { border-top: 1px solid var(--line); margin-top: 72px; padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+footer { border-top: 1px solid var(--line); margin-top: 72px; padding: 40px 0; color: var(--text); font-size: 14.4px; text-align: center; }
 
 /* Search */
 dialog { width: min(560px, calc(100vw - 32px)); margin: 12vh auto auto; padding: 0; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; }
@@ -107,8 +107,14 @@ dialog button { font: inherit; font-size: 14px; color: var(--muted); background:
   .item time, .item .when { grid-column: 1; grid-row: 1; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print { .nav, dialog { display: none; } }
+@media print { .nav, dialog, #to-top { display: none; } }
 .note:empty { display: none; }
 .sub { font-size: 18px; margin: 32px 0 12px; }
 h2 + .sub { margin-top: 0; }
 .empty { border-top: 1px solid var(--line); margin: 0; padding: 15px 0 0; font-size: 15px; color: var(--muted); }
+
+/* Back to top */
+#to-top { position: fixed; right: max(16px, min(30px, 3vw)); bottom: 88px; z-index: 4; width: 40px; height: 40px; padding: 8px; border: 0; border-radius: 50%; color: light-dark(#fff, #171614); background: light-dark(rgb(23 22 20 / .5), rgb(255 255 255 / .5)); cursor: pointer; }
+#to-top:hover { background: var(--link); }
+#to-top[hidden] { display: none; }
+#to-top svg { display: block; }

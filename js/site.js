@@ -24,6 +24,13 @@
   addEventListener('scroll', mark, { passive: true });
   mark();
 
+  /* Back-to-top button, shown after scrolling down */
+  const toTop = $('#to-top');
+  const showTop = () => { toTop.hidden = scrollY < 400; };
+  addEventListener('scroll', showTop, { passive: true });
+  showTop();
+  toTop.onclick = () => scrollTo({ top: 0 });
+
   /* Citation counts, from gs_data.json (refreshed by the GitHub Action) */
   const scholar = id => 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=93eurFsAAAAJ&citation_for_view=' + encodeURIComponent(id);
   const key = t => (t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
