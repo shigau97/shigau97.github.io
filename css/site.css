@@ -55,6 +55,7 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
 .side p { margin: 0 0 6px; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin: 18px 0 0; padding: 0; }
 .tags li { border: 1px solid var(--accent-line); color: var(--accent); background: var(--accent-bg); border-radius: 99px; padding: 2px 11px; font-size: 14px; }
+.side .open-to { margin: 22px 0 0; }
 
 h1 { font-size: clamp(36px, 6vw, 46px); line-height: 1.1; letter-spacing: -.025em; font-weight: 600; margin: 0 0 24px; }
 .lead { font-size: 20px; line-height: 1.42; margin: 0 0 16px; max-width: 700px; }
@@ -100,6 +101,7 @@ dialog button { font: inherit; font-size: 14px; color: var(--muted); background:
   .side-inner { position: static; display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 18px; align-items: center; margin-bottom: 30px; }
   .side img { width: 96px; height: 96px; margin: 0; }
   .tags { grid-column: 1 / -1; }
+  .side .open-to { display: none; }
 }
 @media (max-width: 560px) {
   .item time, .item .when { grid-column: 1; grid-row: 1; }
