@@ -39,7 +39,7 @@
     const asOf = isNaN(updated) ? '' : ` (${updated.toLocaleDateString('en-US', { month: 'short', year: 'numeric' })})`;
     if (data.citedby) $('#citations').textContent = `Cited ${data.citedby} times on Google Scholar${asOf}.`;
     for (const [id, pub] of Object.entries(data.publications || {})) {
-      let item = $$('#paper-list .item').find(n => n.dataset.scholar === id || key($('h3', n).textContent) === key(pub.bib?.title));
+      let item = $$('#papers .item, #press .item').find(n => n.dataset.scholar === id || key($('h3', n).textContent) === key(pub.bib?.title));
       if (!item) { // a new paper on Scholar that is not in index.html yet
         item = el('article', '', { className: 'item' });
         const h = el('h3', '');
