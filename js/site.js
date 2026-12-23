@@ -12,6 +12,16 @@
     try { localStorage.setItem('theme', root.dataset.theme); } catch {}
   };
 
+  /* Menu button on phones */
+  const menuButton = $('#menu-button');
+  const setMenu = open => menuButton.setAttribute('aria-expanded', open);
+  menuButton.onclick = () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true');
+  $('#menu').addEventListener('click', e => { if (e.target.closest('a, #open-search')) setMenu(false); });
+  document.addEventListener('click', e => { if (!e.target.closest('.nav')) setMenu(false); });
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); }
+  });
+
   /* Highlight the current section in the navigation */
   const navLinks = $$('.nav a');
   const sections = navLinks.map(a => $(a.getAttribute('href')));

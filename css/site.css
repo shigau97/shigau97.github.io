@@ -44,6 +44,8 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
 .nav a[aria-current] { color: var(--link); font-weight: 600; }
 .nav svg { width: 19px; height: 19px; flex: none; }
 .nav kbd { font: inherit; }
+#menu { display: flex; align-items: center; }
+.nav #menu-button { display: none; }
 
 /* Page layout */
 .page { display: grid; grid-template-columns: minmax(0, 1fr) 200px; column-gap: 56px; padding-top: 88px; }
@@ -100,12 +102,22 @@ dialog button { font: inherit; font-size: 14px; color: var(--muted); background:
   .tags { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
-  .nav .wrap { padding: 0 8px; justify-content: space-between; }
-  .nav a, .nav button { padding: 0 6px; font-size: 15px; }
-  .nav button { min-width: 36px; }
-  .nav kbd { display: none; }
   .item time, .item .when { grid-column: 1; grid-row: 1; }
 }
+/* Phones: the links collapse into a menu button */
+@media (max-width: 575px) {
+  .nav .wrap { padding: 0 10px; }
+  .nav #menu-button { display: flex; flex-direction: column; gap: 5px; width: 44px; padding: 0; }
+  #menu-button span { width: 22px; height: 2px; border-radius: 1px; background: currentColor; transition: transform .2s, opacity .2s; }
+  #menu-button[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  #menu-button[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  #menu-button[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  #menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; padding: 6px 12px 12px; background: var(--bg); border-bottom: 1px solid var(--line); max-height: calc(100vh - 57px); overflow-y: auto; }
+  #menu-button[aria-expanded="true"] + #menu { display: flex; }
+  #menu a, #menu button { justify-content: flex-end; }
+  .nav kbd { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { #menu-button span { transition: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print { .nav, dialog, #to-top { display: none; } }
 .note:empty { display: none; }
