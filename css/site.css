@@ -51,7 +51,7 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
 .page { display: grid; grid-template-columns: minmax(0, 1fr) 200px; column-gap: 56px; padding-top: 88px; }
 .side { grid-column: 2; grid-row: 1 / span 2; }
 .side-inner { position: sticky; top: 100px; font-size: 15px; line-height: 1.45; }
-.side img { display: block; width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; }
+.side img { display: block; width: 180px; height: 180px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; }
 .side p { margin: 0 0 6px; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin: 18px 0 0; padding: 0; }
 .tags li { border: 1px solid var(--accent-line); color: var(--accent); background: var(--accent-bg); border-radius: 99px; padding: 2px 11px; font-size: 14px; }
@@ -98,8 +98,8 @@ dialog button { font: inherit; font-size: 14px; color: var(--muted); background:
 
 @media (max-width: 800px) {
   .page { display: block; padding-top: 32px; }
-  .side-inner { position: static; display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 18px; align-items: center; margin-bottom: 30px; }
-  .side img { width: 96px; height: 96px; margin: 0; }
+  .side-inner { position: static; display: grid; grid-template-columns: 112px minmax(0, 1fr); column-gap: 18px; align-items: center; margin-bottom: 30px; }
+  .side img { width: 112px; height: 112px; margin: 0; }
   .tags { grid-column: 1 / -1; }
   .side .open-to { display: none; }
 }
