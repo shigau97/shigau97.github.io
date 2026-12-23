@@ -1,788 +1,242 @@
 <!DOCTYPE html>
-<html lang="en-us">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<html lang="en">
+<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="generator" content="Source Themes Academic 4.3.1">
-  <meta name="author" content="Shivani Gautam">
-  <meta name="description" content="Software Engineer">
-  <link rel="alternate" hreflang="en-us" href="http://localhost:1313/">
-  <meta name="theme-color" content="#2962ff">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha256-ygkqlh3CYSUri3LhQxzdcm0n1EQvH2Y+U5S2idbLtxs=" crossorigin="anonymous">
-          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/github.min.css" crossorigin="anonymous" title="hl-light">
-          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
-  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:400,700|Roboto:400,400italic,700|Roboto+Mono">
-  <link rel="stylesheet" href="/css/academic.min.aebf6ad474c2ff50ae0b78ca18c392cf.css">
-  <link rel="alternate" href="/index.xml" type="application/rss+xml" title="Shivani Gautam">
-  <link rel="feed" href="/index.xml" type="application/rss+xml" title="Shivani Gautam">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="icon" type="image/png" href="/img/icon.png">
-  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
-  <link rel="canonical" href="http://localhost:1313/">
-  <meta property="twitter:card" content="summary">
-  <meta property="og:site_name" content="Shivani Gautam">
-  <meta property="og:url" content="http://localhost:1313/">
-  <meta property="og:title" content="Shivani Gautam">
-  <meta property="og:description" content="Software Engineer"><meta property="og:image" content="http://localhost:1313/img/icon-192.png">
-  <meta property="og:locale" content="en-us">
-  <meta property="og:updated_time" content="2020-02-29T10:49:18&#43;08:00">
   <title>Shivani Gautam</title>
+  <meta name="author" content="Shivani Gautam">
+  <meta name="description" content="Shivani Gautam is a Computer Science PhD candidate at North Dakota State University working on machine learning, explainable AI and the interpretability of deep foundation models.">
+  <link rel="canonical" href="https://shigau97.github.io/">
+  <link rel="icon" href="img/avatar2.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shivani Gautam">
+  <meta property="og:description" content="Shivani Gautam is a Computer Science PhD candidate at North Dakota State University working on machine learning, explainable AI and the interpretability of deep foundation models.">
+  <meta property="og:url" content="https://shigau97.github.io/">
+  <meta property="og:image" content="https://shigau97.github.io/img/avatar2.jpg">
+  <meta name="twitter:card" content="summary">
+  <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 </head>
-<body id="top" data-spy="scroll" data-target="#navbar-main" data-offset="71" >
-  <aside class="search-results" id="search">
-  <div class="container">
-    <section class="search-header">
-      <div class="row no-gutters justify-content-between mb-3">
-        <div class="col-6">
-          <h1>Search</h1>
-        </div>
-        <div class="col-6 col-search-close">
-          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
-        </div>
-      </div>
-      <div id="search-box">
-        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
-        autocomplete="off" autocorrect="off" role="textbox" spellcheck="false" type="search">
-      </div>
-    </section>
-    <section class="section-search-results">
-      <div id="search-hits">
-      </div>
-    </section>
-  </div>
-</aside>
-<nav class="navbar navbar-light fixed-top navbar-expand-lg py-0" id="navbar-main">
-  <div class="container">
-      <a class="navbar-brand" href="/">Shivani Gautam</a>
-      <button type="button" class="navbar-toggler" data-toggle="collapse"
-              data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
-        <span><i class="fas fa-bars"></i></span>
-      </button>
-    <div class="collapse navbar-collapse" id="navbar">
-      <ul class="navbar-nav mr-auto">
-        <li class="nav-item">
-          <a class="nav-link " href="/#about" data-target="#about">
-            <span>Home</span>
-          </a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link " href="/#experience" data-target="#experience">
-            <span>Experience</span>
-          </a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link " href="/#projects" data-target="#projects">
-            <span>Projects</span>
-          </a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link " href="/#accomplishments" data-target="#accomplishments">
-            <span>Accomplishments</span>
-          </a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link " href="/#publications" data-target="#publications">
-            <span>Publications</span>
-          </a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link " href="/#posts" data-target="#posts">
-            <span>Posts</span>
-          </a>
-        </li>
-      </ul>
-      <ul class="navbar-nav ml-auto">
-        <li class="nav-item">
-          <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-dark-toggle" href="#"><i class="fas fa-moon" aria-hidden="true"></i></a>
-        </li>
-      </ul>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a href="#about">about</a>
+      <a href="#papers">papers</a>
+      <a href="#experience">experience</a>
+      <a href="#writing">writing</a>
+      <button id="open-search" type="button" aria-label="Search"><kbd>⌘ K</kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
     </div>
-  </div>
-</nav>
-<span class="js-widget-page d-none"></span>
-  <section id="about" class="home-section wg-about   "  >
-    <div class="container">
-<div class="row" itemprop="author" itemscope itemtype="http://schema.org/Person" itemref="person-email person-telephone person-address">
-  <div class="col-12 col-lg-4">
-    <div id="profile">
-      <img class="portrait" src="/img/avatar2.jpg" itemprop="image" alt="Shivani Gautam Profile picture">
-      <div class="portrait-title">
-        <h2 itemprop="name">Shivani Gautam</h2>
-        <h3 itemprop="jobTitle">Computer Science PhD Student</h3>
-        <h3>
-          <span>North Dakota State University</span>
-        </h3>
-        <h3 itemprop="worksFor" itemscope itemtype="http://schema.org/Organization">
-          <span itemprop="name"></span>
-        </h3>
-      </div>
-      <link itemprop="url" href="">
-      <ul class="network-icon" aria-hidden="true">
-        <li>
-          <a itemprop="sameAs" href="https://github.com/shigau97" target="_blank" rel="noopener">
-            <i class="fab fa-github big-icon"></i>
-          </a>
-        </li>
-        <li>
-          <a itemprop="sameAs" href="https://www.linkedin.com/in/shivani-gautam1/" target="_blank" rel="noopener">
-            <i class="fab fa-linkedin big-icon"></i>
-          </a>
-        </li>
-        <li>
-          <a itemprop="sameAs" href="mailto:dev.shivanigautam@gmail.com"  target="_blank" rel="noopener">
-            <i class="fas fa-envelope big-icon"></i>
-          </a>
-        </li>     
-        <li>
-          <a href="https://scholar.google.com/citations?user=93eurFsAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="google-scholar">
-            <img src="https://img.icons8.com/?size=45&id=drPiDBy9kkJ3&format=png&color=1E88E5" alt="Citations" style="vertical-align: middle;">
-          </a>
-        </li>
-      </ul>
-    </div>
-  </div>
-  <div class="col-12 col-lg-8" itemprop="description">
-    <h1>Biography</h1>
-    <p>I am a PhD Candidate at NDSU Fargo, working in Machine Learning and Explainable AI related research under the supervision of <a href="http://www.cs.ndsu.nodak.edu/~siludwig/" target="_blank" rel="noopener">Dr. Simone Ludwig</a>. I am particularly passionate about developing tools to enhance interpretability, reliability and controllability of deep foundation models. I have previously worked on Text Mining, Classification Algorithms, Wireless Sensor Networks and cryptography as a Research Assistant at GGSIPU-BPIT IT department under supervision of <a href = "https://scholar.google.com/citations?user=GG0QPo0AAAAJ&hl=en" target="_blank" rel="noopener">Dr. Shailendra Gaur</a></p>
-    <div class="row">
-      <div class="col-md-5">
-        <h3>Interests</h3>
-        <ul class="ul-interests">
-          <li>Deep Learning</li>
-          <li>Image Processing</li>
-          <li>Interpretable ML</li>
+  </nav>
+
+  <main class="wrap page">
+    <aside class="side" aria-label="Profile">
+      <div class="side-inner">
+        <img src="img/avatar2.jpg" width="150" height="150" alt="Shivani Gautam in a graduation cap and gown">
+        <div>
+          <p><strong>PhD Candidate</strong><br><a href="https://www.ndsu.edu">North Dakota State University</a></p>
+          <p>Fargo, North Dakota</p>
+        </div>
+        <ul class="tags" aria-label="Interests">
+          <li>deep learning</li>
+          <li>interpretable ML</li>
+          <li>image processing</li>
         </ul>
       </div>
-      <div class="col-md-7">
-        <h3>Education</h3>
-        <ul class="ul-edu fa-ul">
-          <li>
-            <i class="fa-li fas fa-graduation-cap"></i>
-            <div class="description">
-              <p class="course">PhD in Computer Science, 2026</p>
-              <p class="institution">North Dakota State University</p>
-            </div>
-          </li>
-          <li>
-            <i class="fa-li fas fa-graduation-cap"></i>
-            <div class="description">
-              <p class="course">MS in Information Technology, 2021</p>
-              <p class="institution">Minnesota State University, Mankato</p>
-            </div>
-          </li>
-          <li>
-            <i class="fa-li fas fa-graduation-cap"></i>
-            <div class="description">
-              <p class="course">B.Tech in Information Technology, 2019</p>
-              <p class="institution">Guru Gobind Singh Indraprastha University, BPIT, Delhi</p>
-            </div>
-          </li>
+    </aside>
+
+    <div>
+      <header id="about">
+        <h1>Shivani Gautam</h1>
+        <p class="lead">PhD candidate in Computer Science at North Dakota State University, working on machine learning and explainable AI. I am passionate about developing tools that make deep foundation models more interpretable, reliable and controllable.</p>
+        <p class="bio">I am supervised by <a href="http://www.cs.ndsu.nodak.edu/~siludwig/">Dr. Simone Ludwig</a>. Previously I worked on text mining, classification algorithms, wireless sensor networks and cryptography as a research assistant at <strong>GGSIPU-BPIT</strong>, under the supervision of <a href="https://scholar.google.com/citations?user=GG0QPo0AAAAJ&amp;hl=en">Dr. Shailendra Gaur</a>. M.S. in Information Technology from <strong>Minnesota State University, Mankato</strong>.</p>
+        <ul class="links">
+          <li><a href="https://scholar.google.com/citations?user=93eurFsAAAAJ&amp;hl=en">Scholar</a></li>
+          <li><a href="https://www.linkedin.com/in/shivani-gautam1/">LinkedIn</a></li>
+          <li><a href="https://github.com/shigau97">GitHub</a></li>
+          <li><a href="https://shigau97.wordpress.com/">Blog</a></li>
+          <li><a href="mailto:dev.shivanigautam@gmail.com">Email</a></li>
         </ul>
-      </div>
-    </div>
-  </div>
-</div>
-    </div>
-  </section>
-  <section id="experience" class="home-section wg-experience   "  >
-    <div class="container">
-<div class="row">
-  <div class="col-12 col-lg-4 section-heading">
-    <h1>Experience</h1>
-  </div>
-  <div class="col-12 col-lg-8">
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col ">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border exp-fill">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1">Machine Learning Research Assistant</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://www.ndsu.edu" target="_blank" rel="noopener">North Dakota State University</a></h4>
-            <div class="text-muted exp-meta">
-              June 2026 –
-                Present
-                <span class="middot-divider"></span>
-                <span> Fargo, North Dakota, USA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col ">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1">Data Reporting Analyst Intern</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://www.merchology.com/" target="_blank" rel="noopener">Merchology</a></h4>
-            <div class="text-muted exp-meta">
-              Dec 2025 –
-                March 2026
-                <span class="middot-divider"></span>
-                <span> Plymouth, Minnesota, USA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col ">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1">High Performance Computing CCAST Research Intern</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://www.ndsu.edu/ccast" target="_blank" rel="noopener">Center for Computationally Assisted Science and Technology (CCAST)</a></h4>
-            <div class="text-muted exp-meta">
-              May 2025 –
-                Dec 2025
-                <span class="middot-divider"></span>
-                <span> Fargo, North Dakota, USA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col ">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1"> Information Technology Service Consultant</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://www.ndsu.edu/it/" target="_blank" rel="noopener">NDSU IT Division</a></h4>
-            <div class="text-muted exp-meta">
-              Oct 2021 –
-                May 2025
-                <span class="middot-divider"></span>
-                <span>North Dakota, USA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border ">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1"> Research Assistant</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://cornerstone.lib.mnsu.edu/urs/2021/graduate-oral-session-01/3//" target="_blank" rel="noopener">Center for Excellence in Teaching and Learning - CETL, MNSU Library</a></h4>
-            <div class="text-muted exp-meta">
-              Aug 2020 –
-                May 2021
-                <span class="middot-divider"></span>
-                <span>Minnesota, USA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border ">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1">Software Developer</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://www.biologydrurmila.com/" target="_blank" rel="noopener">Biology Classes Inc</a></h4>
-            <div class="text-muted exp-meta">
-              Summer 2019
-                <span class="middot-divider"></span>
-                <span>Delhi, India</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="row experience">
-      <div class="col-auto text-center flex-column d-none d-sm-flex">
-        <div class="row h-50">
-          <div class="col border-right">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-        <div class="m-2">
-          <span class="badge badge-pill border ">&nbsp;</span>
-        </div>
-        <div class="row h-50">
-          <div class="col ">&nbsp;</div>
-          <div class="col">&nbsp;</div>
-        </div>
-      </div>
-      <div class="col py-2">
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title exp-title text-muted mt-0 mb-1">Software Engineer Extern</h4>
-            <h4 class="card-title exp-company text-muted my-0"><a href="https://www.soprasteria.com/" target="_blank" rel="noopener">Sopra Steria</a></h4>
-            <div class="text-muted exp-meta">
-              Summer 2018
-                <span class="middot-divider"></span>
-                <span>Delhi, India</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-    </div>
-  </section>
-  <section id="projects" class="home-section wg-projects   "  >
-    <div class="container">
-<div class="row">
-  <div class="col-12 col-lg-4 section-heading">
-    <h1>Projects</h1>
-  </div>
-  <div class="col-12 col-lg-8">
-        <div class="card experience course">
-          <div class="card-body"><a href="https://ieeexplore.ieee.org/abstract/document/11337448" target="_blank" rel="noopener"><h4 class="card-title exp-title text-muted my-0">Attention-Enabled Fusion Based Multi Class Malware Family Classification</h4></a><div class="card-subtitle my-0 article-metadata"><a href="https://learn.microsoft.com/en-us/credentials/" target="_blank" rel="noopener"></a><span class="middot-divider"></span>
-            </div>
-              <div class="card-text">
-                <p>
-                  Research investigated behavior-based multi-class malware family classification using the large-scale BCCC-Mal-NetMem-2025 dataset. Using a MSFormer (Multi-Sequence Fusion Classifier), transformer-inspired architecture designed for multi-class malware family classification through an attention mechanism, harnessing the complementary strengths of network and memory modalities for more accurate and robust family-level classification. Our fusion framework integrates multi-head attention mechanisms with Word2Vec embeddings and applies SMOTE to address class imbalance, followed by a fusion layer for improved classification, unlike previous work that relied solely on a single-source dataset... 
-                </p>
-              </div>
-              <a class="card-link" href="https://ieeexplore.ieee.org/abstract/document/11337448" target="_blank" rel="noopener">
-                See project 
-              </a>
-          </div>
-        </div>
+      </header>
 
-
-      <div class="card experience course">
-        <div class="card-body"><a href="https://scholar.google.com/scholar?oi=bibs&cluster=5764810392587239266&btnI=1&hl=en" target="_blank" rel="noopener"><h4 class="card-title exp-title text-muted my-0">A Comparative Study and Analysis of Cryptographic Algorithms: RSA, DES, AES, BLOWFISH, 3-DES, and TWOFISH</h4></a><div class="card-subtitle my-0 article-metadata"><a href="https://www.coursera.org" target="_blank" rel="noopener"></a><span class="middot-divider"></span>
-          </div>
-            <div class="card-text">
-              <p>
-                Network security through cryptographic algorithm and protocols remains the best suitable method for maintaining confidentiality such that in this paper different cryptographic algorithms are compared, analysis is performed and results are obtained for further operations on the basis of outcomes. Network Security; Cryptography; RSA; DES; AES; Blowfish; 3-DES
-              </p>
-            </div>
-            <a class="card-link" href="https://scholar.google.com/scholar?oi=bibs&cluster=5764810392587239266&btnI=1&hl=en" target="_blank" rel="noopener">
-              See project 
-            </a>
+      <section id="papers">
+        <h2>Papers</h2>
+        <p class="note" id="citations"></p>
+        <div id="paper-list">
+        <article class="item">
+          <h3><a href="https://ieeexplore.ieee.org/document/11811113">Explainability in Agentic Security Operations: A Survey of Transparency Mechanisms in Autonomous Cyber Defense Systems</a></h3>
+          <span class="when">Oct 2026</span>
+          <p><strong>Shivani Gautam</strong>, Simone A. Ludwig · IEEE ETECOM 2026</p>
+          <p>A survey of how autonomous, agent-based cyber defense systems can be made transparent and explainable.</p>
+          <p class="actions"><a class="button" href="https://ieeexplore.ieee.org/document/11811113">Read on IEEE Xplore →</a><a href="https://github.com/shigau97/Explainability-in-Agentic-Security-Operations-A-Survey">GitHub</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:WF5omc3nYNoC">
+          <h3><a href="https://ieeexplore.ieee.org/abstract/document/11337448">Attention-Enabled Fusion Based Multi Class Malware Family Classification Using Large Scale BCCC-Mal-NetMem-2025 Dataset</a></h3>
+          <span class="when">Oct 2025</span>
+          <p><strong>Shivani Gautam</strong>, Simone A. Ludwig · IEEE Cyber Awareness and Research Symposium (CARS) 2025</p>
+          <p>MSFormer is a transformer-inspired classifier that uses attention to fuse network and memory behavior for malware family classification. It combines multi-head attention with Word2Vec embeddings, and applies SMOTE to address class imbalance, where earlier work relied on a single data source.</p>
+          <p class="actions"><a class="button" href="https://ieeexplore.ieee.org/abstract/document/11337448">Read on IEEE Xplore →</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:WF5omc3nYNoC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:Y0pCki6q_DkC">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:Y0pCki6q_DkC">Finding Sparse Autoencoder Representations Of Errors In CoT Prompting</a></h3>
+          <span class="when">2025</span>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:Y0pCki6q_DkC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:eQOLeE2rZwMC">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:eQOLeE2rZwMC">NDSU Grad Hub: A resource-rich community for graduate students</a></h3>
+          <span class="when">2024</span>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:eQOLeE2rZwMC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:YsMSGLbcyi4C">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:YsMSGLbcyi4C">Diabetic Foot Ulcer Segmentation Using Machine Learning</a></h3>
+          <span class="when">2023</span>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:YsMSGLbcyi4C">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:W7OEmFMy1HYC">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:W7OEmFMy1HYC">Comparing Models of Medical Image Classification with Segmentation</a></h3>
+          <span class="when">2023</span>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:W7OEmFMy1HYC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:zYLM7Y9cAGgC">
+          <h3><a href="https://doi.org/10.47974/2019.tjcdta.004">A comparative study of certificate and certificate-less cryptographic algorithm and its energy consumption analysis in WSN</a></h3>
+          <span class="when">Nov 2019</span>
+          <p><strong>Shivani Gautam</strong>, Shailendra Singh Gaur, Sarfaraz Masood · TARU Journal of Computer Dynamics &amp; Technological Advances</p>
+          <p class="actions"><a href="https://doi.org/10.47974/2019.tjcdta.004">DOI</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:zYLM7Y9cAGgC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:qjMakFHDy7sC">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:qjMakFHDy7sC">Analysing Huge Data Collection And Comparing Through Algorithms: KNN, Naive And Collaborative Filtering &amp; Hybrid</a></h3>
+          <span class="when">Jul 2019</span>
+          <p>Pooja Mudgil, <strong>Shivani Gautam</strong>, Uditta Chhabra, Mansi Jadaun, Paras Jain, Vikas Singh</p>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:qjMakFHDy7sC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:UeHWp8X0CEIC">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:UeHWp8X0CEIC">A Comparative Study and Analysis of Cryptographic Algorithms: RSA, DES, AES, BLOWFISH, 3-DES, and TWOFISH</a></h3>
+          <span class="when">2019</span>
+          <p>Compares widely used cryptographic algorithms for maintaining confidentiality in network security, and analyzes the results as a basis for further work.</p>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:UeHWp8X0CEIC">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:u5HHmVD_uO8C">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:u5HHmVD_uO8C">Trusted and Secure Wireless Sensor Network using Cryptographic Algorithm and its comparative analysis</a></h3>
+          <span class="when">2018</span>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:u5HHmVD_uO8C">Google Scholar</a></p>
+        </article>
+        <article class="item" data-scholar="93eurFsAAAAJ:9yKSN-GCB0IC">
+          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:9yKSN-GCB0IC">Zeroes of Polynomials</a></h3>
+          <span class="when">2018</span>
+          <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:9yKSN-GCB0IC">Google Scholar</a></p>
+        </article>
         </div>
-      </div>
-  </div>
-</div>
-    </div>
-  </section>
-  <section id="accomplishments" class="home-section wg-accomplishments   "  >
-    <div class="container">
-<div class="row">
-  <div class="col-12 col-lg-4 section-heading">
-    <h1>Accomplish­ments</h1>
-  </div>
-  <div class="col-12 col-lg-8">
-        <div class="card experience course">
-          <div class="card-body"><a href="https://www.linkedin.com/in/shivani-gautam1/details/certifications/" target="_blank" rel="noopener"><h4 class="card-title exp-title text-muted my-0">Microsoft Azure Fundamentals</h4></a><div class="card-subtitle my-0 article-metadata"><a href="https://learn.microsoft.com/en-us/credentials/" target="_blank" rel="noopener">Microsoft</a><span class="middot-divider"></span>
-              Dec 2023
-            </div>
-              <div class="card-text"><ul>
-    <li>Azure Cloud Fundamentals</li>
-    <li>Integrating Azure applications</li>
-    <li>Background architectures of cloud services</li>
-    </ul>
-    </div>
-              <a class="card-link" href="https://www.linkedin.com/in/shivani-gautam1/details/certifications/" target="_blank" rel="noopener">
-                See certificate
-              </a>
-          </div>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <article class="item">
+          <h3>Machine Learning Research Assistant</h3>
+          <span class="when">Jun 2026 – Present</span>
+          <p><a href="https://www.ndsu.edu">North Dakota State University</a> · Fargo, North Dakota</p>
+        </article>
+        <article class="item">
+          <h3>Data Reporting Analyst Intern</h3>
+          <span class="when">Dec 2025 – Mar 2026</span>
+          <p><a href="https://www.merchology.com/">Merchology</a> · Plymouth, Minnesota</p>
+        </article>
+        <article class="item">
+          <h3>High Performance Computing Research Intern</h3>
+          <span class="when">May 2025 – Dec 2025</span>
+          <p><a href="https://www.ndsu.edu/ccast">Center for Computationally Assisted Science and Technology (CCAST)</a> · Fargo, North Dakota</p>
+        </article>
+        <article class="item">
+          <h3>Information Technology Service Consultant</h3>
+          <span class="when">Oct 2021 – May 2025</span>
+          <p><a href="https://www.ndsu.edu/it/">NDSU IT Division</a> · North Dakota</p>
+        </article>
+        <article class="item">
+          <h3>Research Assistant</h3>
+          <span class="when">Aug 2020 – May 2021</span>
+          <p><a href="https://cornerstone.lib.mnsu.edu/urs/2021/graduate-oral-session-01/3/">Center for Excellence in Teaching and Learning (CETL), MNSU Library</a> · Minnesota</p>
+        </article>
+        <article class="item">
+          <h3>Software Developer</h3>
+          <span class="when">Summer 2019</span>
+          <p><a href="https://www.biologydrurmila.com/">Biology Classes Inc</a> · Delhi, India</p>
+        </article>
+        <article class="item">
+          <h3>Software Engineer Extern</h3>
+          <span class="when">Summer 2018</span>
+          <p><a href="https://www.soprasteria.com/">Sopra Steria</a> · Delhi, India</p>
+        </article>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <article class="item">
+          <h3>PhD in Computer Science</h3>
+          <span class="when">2026</span>
+          <p>North Dakota State University</p>
+        </article>
+        <article class="item">
+          <h3>MS in Information Technology</h3>
+          <span class="when">2021</span>
+          <p>Minnesota State University, Mankato</p>
+        </article>
+        <article class="item">
+          <h3>B.Tech in Information Technology</h3>
+          <span class="when">2019</span>
+          <p>Guru Gobind Singh Indraprastha University, BPIT, Delhi</p>
+        </article>
+      </section>
+
+      <section id="certifications">
+        <h2>Certifications</h2>
+        <article class="item">
+          <h3><a href="https://www.linkedin.com/in/shivani-gautam1/details/certifications/">Microsoft Azure Fundamentals</a></h3>
+          <span class="when">Dec 2023</span>
+          <p><strong>Microsoft</strong></p>
+          <p>Azure cloud fundamentals, integrating Azure applications, and the architecture behind cloud services.</p>
+        </article>
+        <article class="item">
+          <h3><a href="https://www.coursera.org/account/accomplishments/certificate/LGYLJMGP2CL7">Machine Learning</a></h3>
+          <span class="when">Feb 2018</span>
+          <p><strong>Coursera</strong></p>
+          <p>Neural networks, SVMs, hyperparameters and structuring machine learning projects, with a handwritten-number OCR project.</p>
+        </article>
+      </section>
+
+      <section id="writing">
+        <h2>Writing</h2>
+        <h3 class="sub" id="technical">Technical</h3>
+        <div id="medium-list">
+          <p class="empty">New posts on machine learning and explainable AI are on the way.</p>
         </div>
-      <div class="card experience course">
-        <div class="card-body"><a href="https://www.linkedin.com/in/shivani-gautam1/details/certifications/" target="_blank" rel="noopener"><h4 class="card-title exp-title text-muted my-0">Machine Learning</h4></a><div class="card-subtitle my-0 article-metadata"><a href="https://www.coursera.org" target="_blank" rel="noopener">Coursera</a><span class="middot-divider"></span>
-            Feb 2018
-          </div>
-            <div class="card-text"><ul>
-              <li>Introduction to Machine Learning</li>
-              <li>Developing Neural Networks, SVM and understanding hyperparameters</li>
-              <li>Structuring Machine Learning Projects</li>
-              <li>Neural Networks</li>
-              <li>Handwriting numbers OCR Project</li>
-              </ul>
-            </div>
-            <a class="card-link" href="https://www.coursera.org/account/accomplishments/certificate/LGYLJMGP2CL7" target="_blank" rel="noopener">
-              See certificate
-            </a>
+        <p class="more"><a href="https://medium.com/@shigau97">Follow on Medium →</a></p>
+
+        <h3 class="sub" id="life">Life &amp; experiences</h3>
+        <div id="post-list">
+        <article class="item">
+          <h3><a href="https://shigau97.wordpress.com/2026/10/09/my-2nd-time-at-the-ai-conference-from-fargo-to-san-francisco-2026/">My ‘2nd time at the AI Conference’, from Fargo to San Francisco, 2026!!</a></h3>
+          <span class="when">Oct 2026</span>
+        </article>
+        <article class="item">
+          <h3><a href="https://shigau97.wordpress.com/2026/06/04/not-my-2nd-time-running-a-half-marathon-my-fargo-marathon-experience/">Not my 2nd time running a ‘Half Marathon’ – My Fargo Marathon Experience!</a></h3>
+          <span class="when">Jun 2026</span>
+        </article>
+        <article class="item">
+          <h3><a href="https://shigau97.wordpress.com/2025/09/24/from-fargo-to-san-francisco-for-an-ai-conference/">“From Fargo to San Francisco – for an AI Conference”</a></h3>
+          <span class="when">Sep 2025</span>
+        </article>
         </div>
-      </div>
-  </div>
-</div>
+        <p class="more"><a href="https://shigau97.wordpress.com/">See all on WordPress →</a></p>
+      </section>
     </div>
-  </section>
-  <section id="publications" class="home-section wg-pages   "  >
-    <div class="container">
-<div class="row">
-  <div class="col-12 col-lg-4 section-heading">
-    <h1>Publications</h1>
-  </div>
-  <div class="col-12 col-lg-8">
-<div class="media stream-item" itemscope itemtype="http://schema.org/ScholarlyArticle">
-  <div class="media-body">
-    <!--
-    <h3 class="article-title mb-0 mt-0 anew" itemprop="name">
-      <a href="/publication/icip-15/" itemprop="url">Trusted and Secure Wireless Sensor Network using Cryptographic Algorithm and its comparative analysis</a>
-      </h3>
-    -->
-    <div id= "publications-placeholder"> 
-    </div>
-  <!-- Load and display data from gs_data.json 
-    <script>
-      fetch('gs_data.json')
-        .then(response => response.json())
-        .then(data => {
-          // Display Author Name
-          //const nameElement = document.createElement('h2');
-          //nameElement.textContent = data.name;
-          //document.body.appendChild(nameElement);
-          // Display Affiliations
-          //const affiliationElement = document.createElement('p');
-          //affiliationElement.textContent = data.affiliation;
-          //document.body.appendChild(affiliationElement);
-          // Display Publications
-          const container = document.getElementById('publications-placeholder');
-          const publicationsList = document.createElement('ul');
-          for (const publicationId in data.publications) {
-            const publication = data.publications[publicationId];
-            const listItem = document.createElement('li');
-            listItem.textContent = `${publication.bib.title} (${publication.bib.pub_year}) - Citations: ${publication.num_citations}`;
-            publicationsList.appendChild(listItem);
-          }
-          container.appendChild(publicationsList); 
-          console.log(container.innerHTML); 
-          // Example using data from gs_data_shieldsio.json (assuming it has a 'badge_url' property)
-          //const shieldBadge = document.createElement('img');
-          //shieldBadge.src = data.badge_url; 
-          //document.body.appendChild(shieldBadge); 
-        })
-        .catch(error => {
-          console.error('Error fetching data:', error);
-        });
-    </script>
-    
-    <div class="stream-meta article-metadata">
-      <div itemprop="author">
-  <span itemprop="author name" itemtype="http://schema.org/Person"><a href="/authors/shigau97/">Shivani Gautam</a></span>, <span itemprop="author name" itemtype="http://schema.org/Person">SS Gaur</a></span>, <span itemprop="author name" itemtype="http://schema.org/Person">HS Kalsi</span>
-      </div>
-    </div>
-  
-    <div class="btn-links">
-<button type="button" class="btn btn-outline-primary my-1 mr-1 btn-sm js-cite-modal"
-        data-filename="/publication/icip-15/icip-15.bib">
-  Cite
-</button>
-    </div>
-  -->
-  </div>
-  <div class="ml-3">
-  </div>
-</div>
-  </div>
-</div>
-    </div>
-  </section>
-  <section id="posts" class="home-section wg-pages   "  >
-    <div class="container">
-<div class="row">
-  <div class="col-12 col-lg-4 section-heading">
-    <h1>Posts</h1>
-  </div>
-  <div class="col-12 col-lg-8">
-    <div id="wordpress-posts-placeholder">
-      <div class="stream-meta article-metadata">
-        <p>Loading latest posts...</p>
-      </div>
-    </div>
-    <div class="see-all">
-      <a href="https://shigau97.wordpress.com/" target="_blank" rel="noopener noreferrer">
-        See all posts
-        <i class="fas fa-angle-right"></i>
-      </a>
-    </div>
-  </div>
-</div>
-    </div>
-  </section>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js" integrity="sha256-X5PoE3KU5l+JcX+w09p/wHl9AzK333C4hJ2I9S5mD4M=" crossorigin="anonymous"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js" integrity="sha256-aYTdUrn6Ow1DDgh5JTc3aDGnnju48y/1c8s1dgkYPQ8=" crossorigin="anonymous"></script>
-    <script>hljs.initHighlightingOnLoad();</script>
-    <script>
-      const search_index_filename = "/index.json";
-      const i18n = {
-        'placeholder': "Search...",
-        'results': "results found",
-        'no_results': "No results found"
-      };
-      const content_type = {
-        'post': "Posts",
-        'project': "Projects",
-        'publication' : "Publications",
-        'talk' : "Talks"
-        };
-    </script>
-    <script>
-      async function loadWordPressPosts() {
-        const placeholder = document.getElementById('wordpress-posts-placeholder');
-        const wordpressUrl = 'https://public-api.wordpress.com/wp/v2/sites/shigau97.wordpress.com/posts?per_page=3';
+  </main>
 
-        try {
-          const response = await fetch(wordpressUrl);
-          if (!response.ok) {
-            throw new Error('HTTP ' + response.status);
-          }
-          const posts = await response.json();
+  <footer><div class="wrap">© 2026 Shivani Gautam</div></footer>
 
-          if (!Array.isArray(posts) || posts.length === 0) {
-            placeholder.innerHTML = '<p>No recent posts found.</p>';
-            return;
-          }
-
-          placeholder.innerHTML = '';
-          posts.forEach(post => {
-            const postDate = new Date(post.date).toLocaleDateString('en-US', {
-              year: 'numeric',
-              month: 'short',
-              day: 'numeric'
-            });
-            const postLink = post.link || '#';
-            const postTitle = post.title?.rendered || 'Untitled';
-            const excerpt = post.excerpt?.rendered || '';
-            const cleanExcerpt = excerpt.replace(/<[^>]+>/g, '').trim();
-
-            const article = document.createElement('div');
-            article.className = 'media stream-item';
-            article.setAttribute('itemscope', '');
-            article.setAttribute('itemtype', 'http://schema.org/BlogPosting');
-            article.innerHTML = `
-              <div class="media-body">
-                <h3 class="article-title mb-0 mt-0" itemprop="name">
-                  <a href="${postLink}" itemprop="url" target="_blank" rel="noopener">${postTitle}</a>
-                </h3>
-                <div class="article-style" itemprop="articleBody">
-                  ${cleanExcerpt}
-                </div>
-                <div class="stream-meta article-metadata">
-                  <meta content="${post.date_gmt}" itemprop="datePublished">
-                  <meta content="${post.modified_gmt}" itemprop="dateModified">
-                  <div class="article-metadata">
-                    <span class="article-date">
-                      Last updated on
-                      <time>${postDate}</time>
-                    </span>
-                  </div>
-                </div>
-              </div>
-            `;
-            placeholder.appendChild(article);
-          });
-        } catch (error) {
-          console.error('Error loading WordPress posts:', error);
-          placeholder.innerHTML = '<p>Unable to load recent posts at this time.</p>';
-        }
-      }
-
-      document.addEventListener('DOMContentLoaded', loadWordPressPosts);
-    </script>
-    <script id="search-hit-fuse-template" type="text/x-template">
-      <div class="search-hit" id="summary-{{key}}">
-      <div class="search-hit-content">
-        <div class="search-hit-name">
-          <a href="{{relpermalink}}">{{title}}</a>
-          <div class="article-metadata search-hit-type">{{type}}</div>
-          <p class="search-hit-description">{{snippet}}</p>
-        </div>
-      </div>
-      </div>
-    </script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
-    <script src="/js/academic.min.7720ca23a3e05277ade871a05f8331cb.js"></script>
-  <div class="container">
-    <footer class="site-footer">
-  <p class="powered-by">
-    © 2026 &middot; 
-    Powered by the
-    <a href="https://sourcethemes.com/academic/" target="_blank" rel="noopener">Academic theme</a> for
-    <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a> and adapted from 
-    <a href="https://jianchao-li.github.io/" target="_blank" rel="noopener">Jianchao-li's </a> profile.
-    <span class="float-right" aria-hidden="true">
-      <a href="#" id="back_to_top">
-        <span class="button_icon">
-          <i class="fas fa-chevron-up fa-2x"></i>
-        </span>
-      </a>
-    </span>
-  </p>
-</footer>
-  </div>
-<div id="modal" class="modal fade" role="dialog">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Cite</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <pre><code class="tex hljs"></code></pre>
-      </div>
-      <div class="modal-footer">
-        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
-          <i class="fas fa-copy"></i> Copy
-        </a>
-        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
-          <i class="fas fa-download"></i> Download
-        </a>
-        <div id="modal-error"></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script>
-  (async function() {
-    const placeholderId = 'publications-placeholder';
-    const container = document.getElementById(placeholderId);
-    if (!container) {
-      console.error('No container with id', placeholderId);
-      return;
-    }
-
-    // Helper to show an inline error
-    function showError(msg) {
-      container.innerHTML = '<p class="text-danger">Error loading publications: ' + msg + '</p>';
-    }
-
-    try {
-      const res = await fetch('/gs_data.json', {cache: 'no-store'});
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      const data = await res.json();
-
-      // Show total citations (if present)
-      const total = typeof data.citedby === 'number' ? data.citedby : (data.citedby ? Number(data.citedby) : null);
-      if (total !== null && !Number.isNaN(total)) {
-        const totalEl = document.createElement('p');
-        totalEl.className = 'lead';
-        totalEl.textContent = `Total citations: ${total}`;
-        container.appendChild(totalEl);
-      }
-
-      // publications may be an object keyed by author_pub_id
-      const publicationsObj = data.publications || {};
-      const pubs = Object.values(publicationsObj)
-        .map(p => ({
-          title: p?.bib?.title || '(no title)',
-          year: p?.bib?.pub_year || '',
-          citations: Number.isFinite(Number(p?.num_citations)) ? Number(p.num_citations) : 0,
-          link: p?.citedby_url || ''
-        }))
-        .sort((a,b) => b.citations - a.citations);
-
-      if (pubs.length === 0) {
-        container.appendChild(document.createElement('p')).textContent = 'No publications found.';
-        return;
-      }
-
-      const list = document.createElement('ul');
-      pubs.forEach(p => {
-        const li = document.createElement('li');
-        li.innerHTML = `${p.title} ${p.year ? `(${p.year})` : ''} — <strong>Citations:</strong> ${p.citations}`;
-        if (p.link) {
-          const anchor = document.createElement('a');
-          anchor.href = p.link;
-          anchor.target = '_blank';
-          anchor.rel = 'noopener';
-          anchor.textContent = ' ↗';
-          li.appendChild(anchor);
-        }
-        list.appendChild(li);
-      });
-      container.appendChild(list);
-
-    } catch (err) {
-      console.error('Error fetching gs_data.json:', err);
-      showError(err.message || 'unknown error');
-    }
-  })();
-</script>
-
+  <dialog id="search" aria-label="Search this site">
+    <form><input id="query" type="search" placeholder="Search papers, experience and posts" aria-label="Search" autocomplete="off"><button id="close-search" type="button">Close</button></form>
+    <div id="results"></div>
+  </dialog>
 </body>
 </html>
