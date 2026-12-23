@@ -1,0 +1,55 @@
+name: Get Citation Data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * *'
+  push:
+    branches: [main]
+    paths:
+      - google_scholar_crawler/**
+      - .github/workflows/citations.yaml
+
+permissions:
+  contents: write
+
+concurrency: citation-data
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: |
+          pip install -r google_scholar_crawler/requirements.txt
+          python -c 'from scholarly import scholarly'
+
+      # Google sometimes blocks GitHub's servers, which makes the crawler hang.
+      # In that case stop after 4 minutes, keep the old numbers and try again tomorrow.
+      - name: Fetch citations
+        working-directory: google_scholar_crawler
+        run: |
+          if timeout 240 python main.py; then
+            cp results/gs_data.json ../gs_data.json
+          else
+            echo "::warning::Google Scholar could not be read today. The site keeps its previous numbers."
+          fi
+
+      - name: Commit and push updated gs_data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gs_data.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m 'chore(ci): update gs_data.json'
+          git pull --rebase origin main
+          git push origin HEAD:main

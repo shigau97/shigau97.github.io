@@ -35,7 +35,9 @@
   const scholar = id => 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=93eurFsAAAAJ&citation_for_view=' + encodeURIComponent(id);
   const key = t => (t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   fetch('gs_data.json').then(r => r.ok ? r.json() : Promise.reject(r.status)).then(data => {
-    if (data.citedby) $('#citations').textContent = `Cited ${data.citedby} times on Google Scholar.`;
+    const updated = new Date(String(data.updated).slice(0, 10) + 'T12:00');
+    const asOf = isNaN(updated) ? '' : ` (${updated.toLocaleDateString('en-US', { month: 'short', year: 'numeric' })})`;
+    if (data.citedby) $('#citations').textContent = `Cited ${data.citedby} times on Google Scholar${asOf}.`;
     for (const [id, pub] of Object.entries(data.publications || {})) {
       let item = $$('#paper-list .item').find(n => n.dataset.scholar === id || key($('h3', n).textContent) === key(pub.bib?.title));
       if (!item) { // a new paper on Scholar that is not in index.html yet

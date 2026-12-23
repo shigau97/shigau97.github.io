@@ -1,60 +1,36 @@
-from scholarly import scholarly
-import jsonpickle
+"""Save Google Scholar citation data as results/gs_data.json.
+
+The Scholar ID comes from the command line, gs_id.txt, or GOOGLE_SCHOLAR_ID.
+"""
 import json
-from datetime import datetime
 import os
 import sys
+from datetime import datetime
+from pathlib import Path
 
-"""
-author: dict = scholarly.search_author_id(os.environ['GOOGLE_SCHOLAR_ID'])
-scholarly.fill(author, sections=['basics', 'indices', 'counts', 'publications'])
-name = author['name']
-author['updated'] = str(datetime.now())
-author['publications'] = {v['author_pub_id']:v for v in author['publications']}
-print(json.dumps(author, indent=2))
-os.makedirs('results', exist_ok=True)
-with open(f'results/gs_data.json', 'w') as outfile:
-    json.dump(author, outfile, ensure_ascii=False)
+from scholarly import scholarly
 
-shieldio_data = {
-  "schemaVersion": 1,
-  "label": "citations",
-  "message": f"{author['citedby']}",
-}
-with open(f'results/gs_data_shields# new / replace near the top
-"""
-
-# choose ID: CLI -> gs_id.txt next to this script -> env
-GS_ID = None
+id_file = Path(__file__).with_name('gs_id.txt')
 if len(sys.argv) > 1:
-    GS_ID = sys.argv[1].strip()
+    gs_id = sys.argv[1].strip()
+elif id_file.exists():
+    gs_id = id_file.read_text(encoding='utf-8').strip()
 else:
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    id_file_path = os.path.join(script_dir, 'gs_id.txt')
-    try:
-        with open(id_file_path, 'r', encoding='utf-8') as f:
-            GS_ID = f.read().strip()
-    except FileNotFoundError:
-        GS_ID = os.environ.get('GOOGLE_SCHOLAR_ID')
+    gs_id = os.environ.get('GOOGLE_SCHOLAR_ID', '')
+if not gs_id:
+    sys.exit('ERROR: no Google Scholar ID given')
 
-if not GS_ID:
-    print('ERROR: Google Scholar ID not provided. Provide as CLI arg, gs_id.txt, or set GOOGLE_SCHOLAR_ID', file=sys.stderr)
-    sys.exit(1)
-
-author: dict = scholarly.search_author_id(GS_ID)
+author = scholarly.search_author_id(gs_id)
 scholarly.fill(author, sections=['basics', 'indices', 'counts', 'publications'])
-name = author.get('name', '')
-author['updated'] = str(datetime.now())
-author['publications'] = {v['author_pub_id']: v for v in author.get('publications', [])}
-print(json.dumps(author, indent=2))
-os.makedirs('results', exist_ok=True)
-with open('results/gs_data.json', 'w', encoding='utf-8') as outfile:
-    json.dump(author, outfile, ensure_ascii=False)
+if not author.get('publications') or 'citedby' not in author:
+    sys.exit('ERROR: Google Scholar returned incomplete data; keeping the old file')
 
-shieldio_data = {
-  "schemaVersion": 1,
-  "label": "citations",
-  "message": f"{author.get('citedby', 0)}",
-}
-with open('results/gs_data_shieldsio.json', 'w', encoding='utf-8') as outfile:
-    json.dump(shieldio_data, outfile, ensure_ascii=False)
+author['updated'] = str(datetime.now())
+author['publications'] = {p['author_pub_id']: p for p in author['publications']}
+
+out = Path('results')
+out.mkdir(exist_ok=True)
+badge = {'schemaVersion': 1, 'label': 'citations', 'message': str(author['citedby'])}
+(out / 'gs_data.json').write_text(json.dumps(author, ensure_ascii=False), encoding='utf-8')
+(out / 'gs_data_shieldsio.json').write_text(json.dumps(badge), encoding='utf-8')
+print(f"{author['citedby']} citations, {len(author['publications'])} publications")
