@@ -17,6 +17,7 @@
   <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/site.js" defer></script>
+  <script src="js/season.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -29,6 +30,7 @@
       <a href="#experience">experience</a>
       <a href="#writing">writing</a>
       <button id="open-search" type="button" aria-label="Search"><kbd>⌘ K</kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <button id="season" type="button" aria-label="Seasonal effect" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(0 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(60 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(120 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(180 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(240 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(300 12 12)"/></svg></button>
       <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
       </div>
     </div>

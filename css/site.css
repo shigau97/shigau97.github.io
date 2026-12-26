@@ -132,3 +132,10 @@ h2 + .sub { margin-top: 0; }
 #to-top:hover { background: var(--link); }
 #to-top[hidden] { display: none; }
 #to-top svg { display: block; }
+
+/* Seasonal effect: the button, and the see-through layers the snow and trees are drawn on */
+.nav #season[hidden] { display: none; }
+.nav #season[aria-pressed="true"] { color: var(--link); }
+#season-canvas, #season-back { position: fixed; inset: 0; z-index: 3; pointer-events: none; }
+#season-back { z-index: -1; } /* the trees sit behind the text */
+@media print { #season-canvas, #season-back { display: none; } }
