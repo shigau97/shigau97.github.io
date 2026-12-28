@@ -27,7 +27,9 @@
       <div id="menu">
       <a href="#about">about</a>
       <a href="#papers">papers</a>
+      <a href="#projects">projects</a>
       <a href="#experience">experience</a>
+      <a href="#talks">talks</a>
       <a href="#writing">writing</a>
       <button id="open-search" type="button" aria-label="Search"><kbd>⌘ K</kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
       <button id="season" type="button" aria-label="Seasonal effect" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(0 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(60 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(120 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(180 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(240 12 12)"/><path d="M12 12V2.5M9.4 4.4 12 7l2.6-2.6" transform="rotate(300 12 12)"/></svg></button>
@@ -61,6 +63,7 @@
         <p class="bio">Before that, I earned my M.S. in Information Technology at <strong>Minnesota State University, Mankato</strong>, where I worked with <a href="https://www.linkedin.com/in/cyrus-azarbod-44391439/">Dr. Cyrus Azarbod</a> on text mining and classification algorithms. My master’s capstone paper combined heterogeneous and homogeneous database environments for apartment lease applications. During my B.Tech in Information Technology at <strong>Guru Gobind Singh Indraprastha University</strong>, Delhi, I was a research assistant under <a href="https://scholar.google.com/citations?user=GG0QPo0AAAAJ&amp;hl=en">Dr. Shailendra Gaur</a>, working on wireless sensor networks and cryptography.</p>
         <ul class="links">
           <li><a href="https://scholar.google.com/citations?user=93eurFsAAAAJ&amp;hl=en">Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0007-3147-3205">ORCID</a></li>
           <li><a href="https://www.linkedin.com/in/shivani-gautam1/">LinkedIn</a></li>
           <li><a href="https://github.com/shigau97">GitHub</a></li>
           <li><a href="https://shigau97.wordpress.com/">Blog</a></li>
@@ -71,6 +74,21 @@
       <section id="papers">
         <h2>Papers</h2>
         <p class="note" id="citations"></p>
+        <h3 class="sub">Accepted, Awaiting Publication</h3>
+        <article class="item">
+          <h3>Choquet-Fused Explainable Single-Cell Subtyping for Acute Myeloid Leukemia</h3>
+          <span class="when">2026</span>
+          <p><strong>Shivani Gautam</strong>, Simone A. Ludwig · IEEE BigData 2026</p>
+          <p>Combines single-cell images with blood cell counts to identify leukemia subtypes, and tests whether the model’s explanations hold up.</p>
+        </article>
+        <article class="item">
+          <h3>Choquet Fuzzy Integral Fusion for Epileptic Seizure Classification Using Heterogeneous and Homogeneous Ensembles</h3>
+          <span class="when">2026</span>
+          <p><strong>Shivani Gautam</strong>, Simone A. Ludwig · International Journal of Artificial Intelligence (AI) in Medicine and Healthcare (IJAIMH)</p>
+          <p>Combines several EEG classifiers to tell epileptic seizures apart from events that only look like them, with a SHAP analysis of the result.</p>
+        </article>
+
+        <h3 class="sub">Published</h3>
         <div id="paper-list">
         <article class="item">
           <h3><a href="https://doi.org/10.1109/cars70730.2026.11826768">Multimodal Behavioral Fusion with Self-Attention and Neuro-Fuzzy Ensemble for Malware Family Attribution</a></h3>
@@ -143,6 +161,37 @@
           <p class="actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=93eurFsAAAAJ&amp;citation_for_view=93eurFsAAAAJ:9yKSN-GCB0IC">Google Scholar</a></p>
         </article>
         </div>
+        <p class="more"><a href="https://scholar.google.com/citations?user=93eurFsAAAAJ&amp;hl=en">More on Google Scholar →</a> &nbsp; <a href="https://orcid.org/0009-0007-3147-3205">ORCID →</a> &nbsp; <a href="https://www.researchgate.net/profile/Shivani-Gautam-3">ResearchGate →</a></p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <article class="item">
+          <h3>MSFormer: Malware Family Classification</h3>
+          <span class="when">2025 – 2026</span>
+          <p>A transformer that combines network traffic and memory behavior to identify eight malware families. It reached 95.17% accuracy on more than 2.6 million samples.</p>
+          <p>PyTorch · TensorFlow · CUDA</p>
+          <p class="actions"><a href="https://ieeexplore.ieee.org/abstract/document/11337448">Paper</a></p>
+        </article>
+        <article class="item">
+          <h3>Explainable Model Fusion for Healthcare</h3>
+          <span class="when">2026</span>
+          <p>A Choquet integral layer that combines several models and accounts for how they interact. I applied it to epileptic seizure classification and leukemia subtyping.</p>
+          <p>Python · XGBoost · EEGNet · SHAP</p>
+        </article>
+        <article class="item">
+          <h3>Crop Disease Detection</h3>
+          <span class="when">Nov 2024</span>
+          <p>A transfer-learning prototype that detects plant disease from crop images, built in three days. It won first place at the NSF-Bayer FARMS Hackathon.</p>
+          <p>Python · transfer learning · computer vision</p>
+        </article>
+        <article class="item">
+          <h3>Classroom Attendance with Raspberry Pi</h3>
+          <span class="when">2019</span>
+          <p>A camera system that takes classroom attendance with 92% accuracy and alerts teachers about missed classes. Supported by the BPIT R&amp;D IT Research Fund.</p>
+          <p>OpenCV · Raspberry Pi</p>
+        </article>
+        <p class="more"><a href="https://github.com/shigau97">More on GitHub →</a></p>
       </section>
 
       <section id="experience">
@@ -220,8 +269,13 @@
       </section>
 
       <section id="awards">
-        <h2>Awards &amp; leadership</h2>
+        <h2>Awards &amp; Leadership</h2>
         <h3 class="sub">Awards</h3>
+        <article class="item">
+          <h3>First Place, NSF-Bayer FARMS Hackathon</h3>
+          <span class="when">Nov 2024</span>
+          <p>AI-driven crop disease detection for food security</p>
+        </article>
         <article class="item">
           <h3>Bill Perrizo Scholarship, PhD</h3>
           <span class="when">Sep 2024</span>
@@ -248,12 +302,48 @@
           <p>Data Resources for Eager and Analytical Minds (DREAM), MNSU</p>
         </article>
         <article class="item">
-          <h3>Treasurer and core team</h3>
+          <h3>Treasurer and Core Team</h3>
           <p>Computer Society of India, BPIT, Delhi</p>
         </article>
         <article class="item">
           <h3>Director</h3>
           <p>Rotary International, District 3012, Delhi</p>
+        </article>
+      </section>
+
+      <section id="talks">
+        <h2>Talks &amp; Service</h2>
+        <h3 class="sub">Talks</h3>
+        <article class="item">
+          <h3>Graduate Student Panel Host</h3>
+          <span class="when">Summer 2025</span>
+          <p>NSF Research Experience for Undergraduates (REU), North Dakota State University</p>
+        </article>
+        <article class="item">
+          <h3>AI for Drawing</h3>
+          <span class="when">Summer 2024, 2025</span>
+          <p>Lecture for high school students, given twice on behalf of <a href="http://www.cs.ndsu.nodak.edu/~siludwig/">Dr. Simone Ludwig</a></p>
+          <p>Cyber Security Summer Camp, North Dakota State University</p>
+        </article>
+
+        <h3 class="sub">Invited Guest</h3>
+        <article class="item">
+          <h3>Invited Guest and Poster Judge</h3>
+          <span class="when">Apr 2026</span>
+          <p><a href="https://easychair.org/cfp/CADSCOM2026">CADSCOM 2026</a>, the 6th Colloquium on Analytics, Data Science and Computing · Minnesota State University, Mankato</p>
+          <p>An ACM chapter conference organized by the Twin Cities ACM Chapter.</p>
+        </article>
+
+        <h3 class="sub">Peer Review</h3>
+        <article class="item">
+          <h3>International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)</h3>
+          <span class="when">2027</span>
+          <p>Review committee member</p>
+        </article>
+        <article class="item">
+          <h3>IEEE World Congress on Computational Intelligence (WCCI)</h3>
+          <span class="when">2026</span>
+          <p>Reviewer, International Joint Conference on Neural Networks (IJCNN) track</p>
         </article>
       </section>
 
@@ -265,7 +355,7 @@
         </div>
         <p class="more"><a href="https://medium.com/@shigau97">Follow on Medium →</a></p>
 
-        <h3 class="sub" id="life">Life &amp; experiences</h3>
+        <h3 class="sub" id="life">Life &amp; Experiences</h3>
         <div id="post-list">
         <article class="item">
           <h3><a href="https://shigau97.wordpress.com/2026/10/09/my-2nd-time-at-the-ai-conference-from-fargo-to-san-francisco-2026/">My ‘2nd time at the AI Conference’, from Fargo to San Francisco, 2026!!</a></h3>
